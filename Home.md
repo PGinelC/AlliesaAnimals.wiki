@@ -2,6 +2,7 @@
 The name has a typo, it'll be fixed eventually.\
 So this is about making a lil cat that bounces around your screen and you can interact with.\
 The idea is that you can put this in any website you own since its just some JS, CSS and some HTML tags.
+As of right now the sprites used are from [this page](https://pop-shop-packs.itch.io/cats-pixel-asset-pack), props to them.
 
 
 ## Notes about doing stuff
